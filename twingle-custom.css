@@ -1,0 +1,355 @@
+/* ====================================
+   TWINGLE SPENDENFORMULAR - Custom CSS
+   Moderne beige Buttons & braune Überschriften
+   ==================================== */
+
+/* === GLOBALE EINSTELLUNGEN === */
+* {
+    box-sizing: border-box;
+}
+
+/* === ÜBERSCHRIFTEN === */
+h1, .shop-headline h1 {
+    color: #5D4E37 !important;
+    font-weight: 700 !important;
+    margin-bottom: 1.5rem !important;
+    line-height: 1.2 !important;
+}
+
+h2 {
+    color: #6B5B45 !important;
+    font-weight: 600 !important;
+}
+
+h3, h4 {
+    color: #7A6B54 !important;
+}
+
+.shop-headline {
+    margin-bottom: 2rem !important;
+    padding-bottom: 1rem !important;
+    border-bottom: 2px solid #F5E6D3 !important;
+}
+
+/* === BUTTONS - MODERNE BEIGE VARIANTEN === */
+button,
+.button,
+input[type="submit"],
+input[type="button"],
+.shop-product-list-buttons button,
+.sticky-wrapper .button {
+    background: linear-gradient(135deg, #F5E6D3 0%, #E8D4BA 100%) !important;
+    color: #5D4E37 !important;
+    border: 2px solid #D4C4A8 !important;
+    padding: 14px 28px !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    border-radius: 10px !important;
+    cursor: pointer !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow: 0 4px 6px rgba(93, 78, 55, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08) !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+button:hover,
+.button:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover {
+    background: linear-gradient(135deg, #E8D4BA 0%, #DCC7A8 100%) !important;
+    border-color: #C4B49A !important;
+    transform: translateY(-3px) !important;
+    box-shadow: 0 8px 12px rgba(93, 78, 55, 0.15), 0 3px 6px rgba(0, 0, 0, 0.1) !important;
+}
+
+button:active,
+.button:active,
+input[type="submit"]:active,
+input[type="button"]:active {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 2px 4px rgba(93, 78, 55, 0.12) !important;
+}
+
+/* Button mit Pfeil */
+.button.arrow,
+button.arrow {
+    padding-right: 45px !important;
+}
+
+.button.arrow-right::after,
+button.arrow-right::after {
+    content: "→" !important;
+    position: absolute !important;
+    right: 18px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    font-size: 20px !important;
+    transition: right 0.3s ease !important;
+}
+
+.button.arrow-right:hover::after,
+button.arrow-right:hover::after {
+    right: 14px !important;
+}
+
+/* Graue Buttons (falls vorhanden) */
+.button.grey,
+button.grey {
+    background: linear-gradient(135deg, #E5E5E5 0%, #D0D0D0 100%) !important;
+    color: #5D4E37 !important;
+    border-color: #BFBFBF !important;
+}
+
+.button.grey:hover,
+button.grey:hover {
+    background: linear-gradient(135deg, #D8D8D8 0%, #C4C4C4 100%) !important;
+    border-color: #ABABAB !important;
+}
+
+/* === WARENKORB-ICON === */
+.shop-cart-icon,
+.twingle-shopping-cart {
+    background-color: #F5E6D3 !important;
+    border: 2px solid #D4C4A8 !important;
+    border-radius: 50% !important;
+    padding: 12px !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 2px 8px rgba(93, 78, 55, 0.15) !important;
+}
+
+.shop-cart-icon:hover,
+.twingle-shopping-cart:hover {
+    background-color: #E8D4BA !important;
+    transform: scale(1.1) !important;
+    box-shadow: 0 4px 12px rgba(93, 78, 55, 0.2) !important;
+}
+
+.shop-cart-icon svg,
+.twingle-shopping-cart svg {
+    fill: #5D4E37 !important;
+}
+
+/* Badge für Anzahl */
+.shop-cart-icon .badge,
+.twingle-shopping-cart .badge {
+    background-color: #5D4E37 !important;
+    color: #F5E6D3 !important;
+    border-radius: 50% !important;
+    font-weight: 700 !important;
+    min-width: 20px !important;
+    height: 20px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 12px !important;
+}
+
+/* === FILTER === */
+.shop-filter {
+    background-color: #FDFBF7 !important;
+    padding: 20px !important;
+    border-radius: 12px !important;
+    border: 1px solid #E8D4BA !important;
+    margin-bottom: 2rem !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05) !important;
+}
+
+.shop-filter select,
+.shop-filter input {
+    border: 2px solid #D4C4A8 !important;
+    border-radius: 8px !important;
+    padding: 10px 15px !important;
+    background-color: white !important;
+    color: #5D4E37 !important;
+    transition: border-color 0.3s ease !important;
+}
+
+.shop-filter select:focus,
+.shop-filter input:focus {
+    border-color: #C4B49A !important;
+    outline: none !important;
+    box-shadow: 0 0 0 3px rgba(245, 230, 211, 0.3) !important;
+}
+
+/* === PRODUKTLISTE === */
+.shop-product-list {
+    margin-top: 2rem !important;
+}
+
+.shop-product-list > div {
+    margin-bottom: 2rem !important;
+}
+
+/* Produktkarten */
+.shop-product-list .small-12 > div,
+.shop-product-list .medium-6 > div,
+.shop-product-list .large-4 > div,
+.shop-product-list .xlarge-3 > div {
+    background: white !important;
+    border: 2px solid #E8D4BA !important;
+    border-radius: 12px !important;
+    padding: 20px !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06) !important;
+    height: 100% !important;
+}
+
+.shop-product-list .small-12 > div:hover,
+.shop-product-list .medium-6 > div:hover,
+.shop-product-list .large-4 > div:hover,
+.shop-product-list .xlarge-3 > div:hover {
+    transform: translateY(-5px) !important;
+    box-shadow: 0 8px 16px rgba(93, 78, 55, 0.12) !important;
+    border-color: #D4C4A8 !important;
+}
+
+/* === PRODUKTLISTEN-BUTTONS === */
+.shop-product-list-buttons {
+    margin-top: 1.5rem !important;
+    padding-top: 1.5rem !important;
+    border-top: 1px solid #F5E6D3 !important;
+}
+
+.shop-product-list-buttons button {
+    width: 100% !important;
+    margin-bottom: 0.5rem !important;
+}
+
+/* === STICKY WRAPPER === */
+.sticky-wrapper {
+    position: sticky !important;
+    top: 20px !important;
+    background: white !important;
+    padding: 20px !important;
+    border-radius: 12px !important;
+    border: 2px solid #E8D4BA !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) !important;
+}
+
+.sticky-wrapper .button {
+    width: 100% !important;
+    margin-top: 1rem !important;
+}
+
+/* === SPALTEN-LAYOUT === */
+.row {
+    margin-left: -0.75rem !important;
+    margin-right: -0.75rem !important;
+}
+
+.column {
+    padding-left: 0.75rem !important;
+    padding-right: 0.75rem !important;
+}
+
+/* === TEXT-AUSRICHTUNG === */
+.text-center {
+    text-align: center !important;
+}
+
+.medium-text-right {
+    text-align: right !important;
+}
+
+@media (max-width: 768px) {
+    .medium-text-right {
+        text-align: center !important;
+    }
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 640px) {
+    button,
+    .button,
+    input[type="submit"],
+    input[type="button"] {
+        padding: 12px 20px !important;
+        font-size: 14px !important;
+    }
+    
+    .shop-headline h1,
+    h1 {
+        font-size: 1.8rem !important;
+    }
+}
+
+/* === FORMULARE === */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+textarea,
+select {
+    border: 2px solid #D4C4A8 !important;
+    border-radius: 8px !important;
+    padding: 12px 15px !important;
+    background-color: white !important;
+    color: #5D4E37 !important;
+    transition: all 0.3s ease !important;
+    font-size: 15px !important;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="number"]:focus,
+textarea:focus,
+select:focus {
+    border-color: #C4B49A !important;
+    outline: none !important;
+    box-shadow: 0 0 0 3px rgba(245, 230, 211, 0.3) !important;
+}
+
+/* === PREISE & BETRÄGE === */
+.price,
+.amount,
+[class*="price"],
+[class*="amount"] {
+    color: #5D4E37 !important;
+    font-weight: 700 !important;
+    font-size: 1.2em !important;
+}
+
+/* === LABELS === */
+label {
+    color: #6B5B45 !important;
+    font-weight: 600 !important;
+    margin-bottom: 0.5rem !important;
+    display: block !important;
+}
+
+/* === AKZENTFARBEN === */
+.accent,
+.highlight {
+    background-color: #F5E6D3 !important;
+    padding: 2px 8px !important;
+    border-radius: 4px !important;
+    color: #5D4E37 !important;
+}
+
+/* === LINKS === */
+a {
+    color: #5D4E37 !important;
+    text-decoration: none !important;
+    transition: color 0.3s ease !important;
+}
+
+a:hover {
+    color: #7A6B54 !important;
+    text-decoration: underline !important;
+}
+
+/* === LADEZUSTÄNDE === */
+button:disabled,
+.button:disabled {
+    opacity: 0.6 !important;
+    cursor: not-allowed !important;
+}
+
+button:disabled:hover,
+.button:disabled:hover {
+    transform: none !important;
+    box-shadow: 0 4px 6px rgba(93, 78, 55, 0.1) !important;
+}
